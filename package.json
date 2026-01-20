@@ -1,0 +1,14 @@
+{
+  "name": "4oy2hw",
+  "version": "1.0.0",
+  "description": "",
+  "main": "hw.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node hw.js",
+    "dev": "node --watch hw.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
